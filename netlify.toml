@@ -1,0 +1,11 @@
+[build]
+  publish = "."
+  command = "node validate.js"
+
+[dev]
+  command = "node validate.js"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
